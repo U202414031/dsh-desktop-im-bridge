@@ -1,6 +1,6 @@
 {
   "name": "dsh-desktop-im-bridge",
-  "version": "0.1.0-dev.0",
+  "version": "0.1.0",
   "description": "In-app IM gateway (QQ / 飞书 / 微信) for DeepSeek Harness Desktop — bridges phone-side chat to the local agent.",
   "license": "MIT",
   "type": "module",
@@ -59,5 +59,8 @@
   "bugs": {
     "url": "https://github.com/U202414031/dsh-desktop-im-bridge/issues"
   },
-  "author": "U202414031 <1093877346@qq.com>"
+  "author": "U202414031 <1093877346@qq.com>",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  }
 }
